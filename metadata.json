@@ -1,0 +1,6 @@
+{
+  "name": "BitLingo",
+  "description": "Um jogo interativo e gamificado para aprender programação nos níveis Fácil, Médio e Difícil, com mascotes animados e explicações inteligentes por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
